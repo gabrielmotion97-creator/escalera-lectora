@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/video.mp4",
+      "destination": "/video2.mp4",
+      "permanent": false
+    }
+  ]
+}
