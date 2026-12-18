@@ -26,7 +26,11 @@ fbq('init','1181675851029349');fbq('track','PageView');fbq('track','ViewContent'
 <p style="margin: 0; font-size: 15px; font-weight: 800; color: #1D4ED8; letter-spacing: 0.04em; text-transform: uppercase">Para mamás y papás de niños de 5 a 9 años</p>
 <h1 style="margin: 0; font-family: Fredoka, sans-serif; font-weight: 700; font-size: clamp(32px, 6vw, 48px); line-height: 1.1; color: #12263F">Tu hijo no tiene un problema de lectura. Tiene un escalón que se saltó.</h1>
 <p style="margin: 0; font-size: 19px; line-height: 1.5; color: #374151">Descubre en 3 minutos dónde se trabó y ayúdalo a leer con confianza con solo 10 minutos al día.</p>
-<video src="video.mp4" autoplay muted loop playsinline preload="auto" style="width:100%;max-width:360px;aspect-ratio:9/16;border-radius:16px;background:#DCE7F7;object-fit:cover"></video>
+<div style="position:relative;width:100%;max-width:360px">
+<video id="vsl" src="video.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="metadata" width="540" height="960" style="display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:16px;background:#FFFFFF;object-fit:cover"></video>
+<button id="snd" type="button" style="position:absolute;left:50%;top:16px;white-space:nowrap;transform:translateX(-50%);background:#12263F;color:#FFFFFF;border:0;border-radius:999px;padding:12px 20px;font:800 16px Nunito,system-ui,sans-serif;min-height:44px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)">🔊 Toca para activar el sonido</button>
+</div>
+<script>(function(){var v=document.getElementById('vsl'),b=document.getElementById('snd');b.addEventListener('click',function(){v.muted=false;v.currentTime=0;v.play();b.style.display='none';});})();</script>
 <a href="#oferta" style="display: block; width: 100%; max-width: 420px; box-sizing: border-box; background: #C2410C; color: #FFFFFF; text-decoration: none; font-weight: 800; font-size: 20px; padding: 18px 24px; border-radius: 14px; min-height: 44px">Quiero el método ahora</a>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; font-size: 15px; font-weight: 700; color: #374151">
 <span>Acceso inmediato</span><span>Garantía de 7 días</span><span>Pago seguro</span>
